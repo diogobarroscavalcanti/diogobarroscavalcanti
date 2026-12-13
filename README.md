@@ -7,13 +7,13 @@
 <h3>🧑‍💻 Sobre mim</h3>
 
 <p>Desenvolvo sistemas empresariais que automatizam rotinas de trabalho, e faço isso com duas formações:
-• Administração, que me ensinou a ler a empresa como estrutura
-• Técnico em Eletrônica, onde aprendi a programar a solução
+<p>• Administração, que me ensinou a ler a empresa como estrutura<p>
+<p>• Técnico em Eletrônica, onde aprendi a programar a solução<p>
 
-Hoje o setor comercial inteiro da G.Lucena Investimentos & Participações, empresa de grande porte e com 47 anos de mercado, opera sobre um sistema que desenvolvi. Em paralelo, conduzo a Infomundi, startup de comunicação pré-incubada no Porto Digital, que me serve de portfólio e de laboratório para o desenvolvimento de sistemas.
+<p>Hoje o setor comercial inteiro da G.Lucena Investimentos & Participações, empresa de grande porte e com 47 anos de mercado, opera sobre um sistema que desenvolvi. Em paralelo, conduzo a Infomundi, startup de comunicação pré-incubada no Porto Digital, que me serve de portfólio e de laboratório para o desenvolvimento de sistemas.<p>
 
-📧diogobarros.cavalcanti@gmail.com
-📞+55 (81) 98118-9380</p>
+<p>📧diogobarros.cavalcanti@gmail.com<p>
+<p>📞+55 (81) 98118-9380</p>
 
 ### 🌐 Vamos conversar?
 
