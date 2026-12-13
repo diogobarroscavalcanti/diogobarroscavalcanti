@@ -6,15 +6,14 @@
 
 <h3>🧑‍💻 Sobre mim</h3>
 
-<p>Olá! Sou graduando em <strong>Administração pela UFRPE</strong> e <strong>Técnico em Eletrônica</strong> formado pelo IFPE, com trajetória acadêmica marcada pela participação ativa em projetos de pesquisa e extensão.</p>
+<p>Desenvolvo sistemas empresariais que automatizam rotinas de trabalho, e faço isso com duas formações:
+• Administração, que me ensinou a ler a empresa como estrutura
+• Técnico em Eletrônica, onde aprendi a programar a solução
 
-<p>Atualmente, atuo como <strong>estagiário no Setor Comercial da G.Lucena Investimentos & Participações</strong>, onde concentro grande parte do meu trabalho na aplicação de inteligência artificial às rotinas da área. Identifico gargalos, desenho fluxos automatizados e desenvolvo soluções que reduzem retrabalho, aceleram análises e qualificam a tomada de decisão com precisão técnica, convertendo processos manuais em rotinas inteligentes e transformando dados dispersos em informação útil para o negócio.</p>
+Hoje o setor comercial inteiro da G.Lucena Investimentos & Participações, empresa de grande porte e com 47 anos de mercado, opera sobre um sistema que desenvolvi. Em paralelo, conduzo a Infomundi, startup de comunicação pré-incubada no Porto Digital, que me serve de portfólio e de laboratório para o desenvolvimento de sistemas.
 
-<p>Paralelamente, exerço minha visão empreendedora através da <strong><a href="https://infomundi.net">Mundi</a></strong>, atualmente em pré-incubação no Porto Digital, onde aplico na prática os fundamentos de administração e empreendedorismo da graduação, somados ao conhecimento técnico em IA e automação.</p>
-
-<p>Tenho experiência prévia na equipe de <strong>Compliance do Sistema FIEPE</strong>, vivência que me proporcionou uma noção sólida do ambiente corporativo: processos formais, hierarquias, fluxos de decisão e a rotina de uma grande organização.</p>
-
-<p>Meu perfil combina domínio avançado em IA e automação de processos com raciocínio lógico e analítico e boa leitura do ambiente corporativo. Esse repertório é reforçado por múltiplas certificações em <strong>Excel avançado, Power BI, análise e administração de bancos de dados, dashboards, metodologias ágeis e comunicação empresarial</strong>, o que me permite estruturar dados, otimizar fluxos e atuar com consistência em diferentes frentes.</p>
+📧diogobarros.cavalcanti@gmail.com
+📞+55 (81) 98118-9380</p>
 
 ### 🌐 Vamos conversar?
 
